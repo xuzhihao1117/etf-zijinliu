@@ -560,7 +560,14 @@ const METRIC_CONFIG = {
 function getMetricConfig() { return METRIC_CONFIG[currentMetric]; }
 
 function getDateRange() {
-    return dates;  // 默认返回全部日期
+    // 只展示最近 1 个月：以最新交易日为基准向前推 1 个日历月
+    // JSON 中仍保留全部历史数据，仅影响页面展示与导出
+    if (dates.length === 0) return dates;
+    const start = new Date(dates[dates.length - 1] + 'T00:00:00');
+    start.setMonth(start.getMonth() - 1);
+    const startKey = `${start.getFullYear()}-${String(start.getMonth() + 1).padStart(2, '0')}-${String(start.getDate()).padStart(2, '0')}`;
+    const filtered = dates.filter(d => d >= startKey);
+    return filtered.length > 0 ? filtered : dates;
 }
 
 function getFilteredTargets() {
@@ -780,7 +787,7 @@ function renderKPIs() {
     const netFlow = dailyInflow - dailyOutflow;
 
     // KPI 3: 期内累计变化
-    const periodLabel = '全部时间';
+    const periodLabel = '最近1个月';
     const periodStart = range[0];
     const periodEnd = range[range.length-1];
 
