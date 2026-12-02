@@ -239,9 +239,9 @@ def backfill_all(start_date: str, end_date: str, filepath: str = None):
             nav = hist.get(date_key)
             if nav is None:
                 continue
-            if rec.get("nav") is None:
-                rec["nav"] = round(nav, 4)
-                filled_nav += 1
+            # 始终用历史净值覆盖：代表ETF代码变更后，旧净值必须同步更新
+            rec["nav"] = round(nav, 4)
+            filled_nav += 1
             # 份额或净值有更新时，始终重算 AUM
             if rec.get("shares") is not None and rec.get("nav") is not None:
                 rec["aum"] = round(rec["shares"] * rec["nav"], 2)
