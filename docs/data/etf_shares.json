@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-07 22:08:12",
+  "last_update": "2026-12-08 20:51:43",
   "records": {
     "2025-05-06": {
       "上证50": {
@@ -79961,6 +79961,143 @@
       },
       "双创50": {
         "shares": 88.3846,
+        "nav": null,
+        "aum": null
+      }
+    },
+    "2026-12-08": {
+      "上证50": {
+        "shares": 262.2073,
+        "nav": null,
+        "aum": null
+      },
+      "中证A500": {
+        "shares": 908.6773,
+        "nav": null,
+        "aum": null
+      },
+      "房地产": {
+        "shares": 30.8385,
+        "nav": null,
+        "aum": null
+      },
+      "有色金属": {
+        "shares": 112.1654,
+        "nav": null,
+        "aum": null
+      },
+      "中证500": {
+        "shares": 20.5201,
+        "nav": null,
+        "aum": null
+      },
+      "环保": {
+        "shares": 5.5767,
+        "nav": null,
+        "aum": null
+      },
+      "国防军工": {
+        "shares": 72.6808,
+        "nav": null,
+        "aum": null
+      },
+      "白酒": {
+        "shares": 297.3895,
+        "nav": null,
+        "aum": null
+      },
+      "银行": {
+        "shares": 124.7668,
+        "nav": null,
+        "aum": null
+      },
+      "非银金融": {
+        "shares": 517.6229,
+        "nav": null,
+        "aum": null
+      },
+      "传媒": {
+        "shares": 69.5092,
+        "nav": null,
+        "aum": null
+      },
+      "钢铁": {
+        "shares": 7.3973,
+        "nav": null,
+        "aum": null
+      },
+      "煤炭": {
+        "shares": 54.5968,
+        "nav": null,
+        "aum": null
+      },
+      "沪深300": {
+        "shares": 5.9379,
+        "nav": null,
+        "aum": null
+      },
+      "光伏": {
+        "shares": 62.0949,
+        "nav": null,
+        "aum": null
+      },
+      "通信": {
+        "shares": 587.3577,
+        "nav": null,
+        "aum": null
+      },
+      "汽车": {
+        "shares": 2.1962,
+        "nav": null,
+        "aum": null
+      },
+      "中证1000": {
+        "shares": 0.6301,
+        "nav": null,
+        "aum": null
+      },
+      "黄金": {
+        "shares": 267.867,
+        "nav": null,
+        "aum": null
+      },
+      "中药": {
+        "shares": 21.5077,
+        "nav": null,
+        "aum": null
+      },
+      "机器人": {
+        "shares": 210.6419,
+        "nav": null,
+        "aum": null
+      },
+      "石油石化": {
+        "shares": 10.2115,
+        "nav": null,
+        "aum": null
+      },
+      "科创50": {
+        "shares": 1834.3518,
+        "nav": null,
+        "aum": null
+      },
+      "科创半导体": {
+        "shares": 809.1945,
+        "nav": null,
+        "aum": null
+      },
+      "科创100": {
+        "shares": 97.1639,
+        "nav": null,
+        "aum": null
+      },
+      "科创芯片": {
+        "shares": 625.9368,
+        "nav": null,
+        "aum": null
+      },
+      "双创50": {
+        "shares": 88.1726,
         "nav": null,
         "aum": null
       }
